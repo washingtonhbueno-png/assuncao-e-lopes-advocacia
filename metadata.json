@@ -1,0 +1,6 @@
+{
+  "name": "Assunção e Lopes Advocacia",
+  "description": "Assessoria e consultoria jurídica em Tangará da Serra, Mato Grosso. Atuação em Direito Tributário, Empresarial, Civil e Penal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

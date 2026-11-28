@@ -1,0 +1,8 @@
+# Fase de protótipo — bloqueio preventivo de indexação pública.
+# Na publicação oficial em https://www.assuncaoelopesadv.com/, substitua por:
+# User-agent: *
+# Allow: /
+# Sitemap: https://www.assuncaoelopesadv.com/sitemap.xml
+
+User-agent: *
+Disallow: /
