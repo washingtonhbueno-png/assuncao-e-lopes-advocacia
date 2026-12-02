@@ -141,20 +141,21 @@ export const siteConfig = {
   },
 
   seo: {
-    productionUrl: import.meta.env.VITE_SITE_URL || 'https://www.assuncaoelopesadv.com',
-    allowIndexing: import.meta.env.VITE_ALLOW_INDEXING === 'true',
+    productionUrl:
+      import.meta.env?.VITE_SITE_URL || 'https://assuncao-e-lopes-advocacia.pages.dev',
+    allowIndexing: import.meta.env?.VITE_ALLOW_INDEXING === 'true',
     defaultTitle: 'Assunção e Lopes Advocacia | Tangará da Serra — MT',
     defaultDescription:
       'Assessoria e consultoria jurídica em Tangará da Serra, Mato Grosso. Atuação em Direito Tributário, Empresarial, Civil e Penal.',
   },
 
   analytics: {
-    // Mantido desativado nesta versão preliminar; sem identificadores fictícios.
+    // Mantido desativado nesta versão preliminar; variáveis opcionais com padrão vazio.
     enabled: false,
-    gtmId: import.meta.env.VITE_GTM_ID || '',
-    ga4Id: import.meta.env.VITE_GA4_ID || '',
-    metaPixelId: import.meta.env.VITE_META_PIXEL_ID || '',
-    gscVerification: import.meta.env.VITE_GSC_VERIFICATION || '',
+    gtmId: import.meta.env?.VITE_GTM_ID || '',
+    ga4Id: import.meta.env?.VITE_GA4_ID || '',
+    metaPixelId: import.meta.env?.VITE_META_PIXEL_ID || '',
+    gscVerification: import.meta.env?.VITE_GSC_VERIFICATION || '',
   },
 
   hero: {
@@ -268,8 +269,8 @@ export const siteConfig = {
       title: 'Direito Empresarial',
       landingHeadline: 'Orientação jurídica para as decisões da sua empresa.',
       shortDescription:
-        'Assessoria jurídica empresarial, análise de contratos, defesa em execuções, revisão de juros e cobrança extrajudicial de dívidas.',
-      cardHighlight: 'Assessoria empresarial com advogado disponível 24h.',
+        'Assessoria jurídica empresarial, análise de contratos, defesa em execuções, revisão de juros abusivos e cobrança extrajudicial de dívidas.',
+      cardHighlight: 'Advogado disponível 24h na assessoria empresarial.',
       landingDescription:
         'Assessoria jurídica em questões empresariais, societárias, contratuais e patrimoniais.',
       approachNote:
@@ -289,35 +290,35 @@ export const siteConfig = {
         {
           title: 'Análise e revisão de contratos',
           description:
-            'Análise jurídica de contratos empresariais, identificação de riscos, revisão de cláusulas e orientação sobre obrigações contratuais.',
+            'Análise jurídica de contratos empresariais, revisão de cláusulas contratuais e identificação de possíveis riscos jurídicos.',
         },
         {
-          title: 'Defesa em processos de execução',
+          title: 'Defesa em execuções',
           description:
-            'Atuação jurídica na defesa de interesses em processos de execução, considerando as particularidades de cada demanda.',
+            'Atuação jurídica na defesa em processos de execução, considerando as particularidades de cada demanda.',
         },
         {
-          title: 'Revisão de juros abusivos',
+          title: 'Revisional de juros abusivos',
           description:
-            'Análise de contratos e encargos financeiros para identificação de possíveis abusividades e avaliação das medidas jurídicas cabíveis.',
+            'Análise de contratos e encargos financeiros para identificação de possíveis juros abusivos e avaliação das medidas jurídicas cabíveis.',
         },
         {
           title: 'Cobrança extrajudicial de dívidas',
           description:
-            'Assessoria jurídica na cobrança extrajudicial de créditos e na negociação de dívidas, considerando as possibilidades legais aplicáveis.',
+            'Assessoria jurídica na cobrança extrajudicial de créditos e negociação de dívidas.',
         },
       ],
       specialHighlight: {
-        title: 'Assessoria empresarial 24 horas',
+        title: 'Assessoria empresarial com advogado disponível 24 horas.',
         description:
-          'Disponibilidade de advogado 24 horas no âmbito da assessoria jurídica empresarial.',
+          'A assessoria jurídica empresarial dispõe de advogado disponível 24 horas, oferecendo suporte jurídico às empresas no âmbito da assessoria contratada.',
         ctaLabel: 'Conheça nossa assessoria empresarial',
       },
       icon: 'empresarial',
       seo: {
         title: 'Direito Empresarial | Assunção e Lopes Advocacia',
         description:
-          'Orientação jurídica para as decisões da sua empresa em Tangará da Serra — MT. Assessoria jurídica empresarial, análise de contratos, defesa em execuções, revisão de juros e cobrança extrajudicial de dívidas.',
+          'Orientação jurídica para as decisões da sua empresa em Tangará da Serra — MT. Assessoria jurídica empresarial, análise de contratos, defesa em execuções, revisão de juros abusivos e cobrança extrajudicial de dívidas.',
       },
     },
     {
