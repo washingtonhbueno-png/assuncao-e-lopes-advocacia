@@ -10,6 +10,17 @@ export type ContactInterestOption =
 
 export type ClientProfileOption = 'Pessoa física' | 'Empresa';
 
+export interface PracticeAreaServiceDetail {
+  title: string;
+  description: string;
+}
+
+export interface PracticeAreaHighlight {
+  title: string;
+  description: string;
+  ctaLabel: string;
+}
+
 export interface PracticeAreaItem {
   id: string;
   slug: string;
@@ -17,9 +28,12 @@ export interface PracticeAreaItem {
   title: PracticeAreaKey;
   landingHeadline: string;
   shortDescription: string;
+  cardHighlight?: string;
   landingDescription: string;
   approachNote: string;
   topics: string[];
+  additionalServices?: PracticeAreaServiceDetail[];
+  specialHighlight?: PracticeAreaHighlight;
   icon: 'tributario' | 'empresarial' | 'civil' | 'penal';
   seo: {
     title: string;
@@ -86,7 +100,9 @@ export const siteConfig = {
       alt: 'Logo oficial Assunção e Lopes Advocacia',
     },
     heroPartners: {
-      src: '/assets/aistudio/socios-principal_76545222.jpeg',
+      src: '/assets/aistudio/socios-hero-novo.webp_762ff598.jpeg',
+      width: 1200,
+      height: 1600,
       alt: 'Sócios da Assunção e Lopes Advocacia, Jorge Luiz Assunção Silva e Lilian da Silva Lopes',
     },
     aboutPartners: {
@@ -252,7 +268,8 @@ export const siteConfig = {
       title: 'Direito Empresarial',
       landingHeadline: 'Orientação jurídica para as decisões da sua empresa.',
       shortDescription:
-        'Orientação jurídica em demandas empresariais, societárias, contratuais e patrimoniais.',
+        'Assessoria jurídica empresarial, análise de contratos, defesa em execuções, revisão de juros e cobrança extrajudicial de dívidas.',
+      cardHighlight: 'Assessoria empresarial com advogado disponível 24h.',
       landingDescription:
         'Assessoria jurídica em questões empresariais, societárias, contratuais e patrimoniais.',
       approachNote:
@@ -268,11 +285,39 @@ export const siteConfig = {
         'Proteção patrimonial',
         'Proteção de dados e LGPD',
       ],
+      additionalServices: [
+        {
+          title: 'Análise e revisão de contratos',
+          description:
+            'Análise jurídica de contratos empresariais, identificação de riscos, revisão de cláusulas e orientação sobre obrigações contratuais.',
+        },
+        {
+          title: 'Defesa em processos de execução',
+          description:
+            'Atuação jurídica na defesa de interesses em processos de execução, considerando as particularidades de cada demanda.',
+        },
+        {
+          title: 'Revisão de juros abusivos',
+          description:
+            'Análise de contratos e encargos financeiros para identificação de possíveis abusividades e avaliação das medidas jurídicas cabíveis.',
+        },
+        {
+          title: 'Cobrança extrajudicial de dívidas',
+          description:
+            'Assessoria jurídica na cobrança extrajudicial de créditos e na negociação de dívidas, considerando as possibilidades legais aplicáveis.',
+        },
+      ],
+      specialHighlight: {
+        title: 'Assessoria empresarial 24 horas',
+        description:
+          'Disponibilidade de advogado 24 horas no âmbito da assessoria jurídica empresarial.',
+        ctaLabel: 'Conheça nossa assessoria empresarial',
+      },
       icon: 'empresarial',
       seo: {
         title: 'Direito Empresarial | Assunção e Lopes Advocacia',
         description:
-          'Orientação jurídica para as decisões da sua empresa em Tangará da Serra — MT. Questões empresariais, societárias, contratuais e patrimoniais.',
+          'Orientação jurídica para as decisões da sua empresa em Tangará da Serra — MT. Assessoria jurídica empresarial, análise de contratos, defesa em execuções, revisão de juros e cobrança extrajudicial de dívidas.',
       },
     },
     {

@@ -1,5 +1,5 @@
 import {Link} from 'react-router-dom';
-import {ArrowRight, ChevronRight, MapPin} from 'lucide-react';
+import {ArrowRight, ChevronRight, Clock, MapPin} from 'lucide-react';
 import {PracticeAreaItem, siteConfig} from '../config/siteConfig';
 import {useContactModal} from '../context/ContactModalContext';
 import {SeoHead} from '../components/SeoHead';
@@ -146,6 +146,69 @@ export function PracticeAreaPage({area}: PracticeAreaPageProps) {
               </Reveal>
             ))}
           </ol>
+
+          {area.additionalServices && area.additionalServices.length > 0 && (
+            <div className="mt-5 grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-5">
+              {area.additionalServices.map((service, index) => (
+                <Reveal key={service.title} delay={index * 0.05} className="h-full">
+                  <article className="flex h-full items-start gap-4 bg-[#F8F6F1] border border-[#0B1929]/12 px-6 py-6 transition-colors duration-200 hover:border-[#C5A572]">
+                    <span className="font-serif text-[23px] leading-none font-semibold text-[#C5A572] tabular-nums shrink-0 mt-0.5">
+                      {String(area.topics.length + index + 1).padStart(2, '0')}
+                    </span>
+                    <div>
+                      <h3 className="font-serif text-[22px] sm:text-[24px] leading-snug font-semibold text-[#0B1929]">
+                        {service.title}
+                      </h3>
+                      <p className="mt-2 text-[15.5px] leading-[1.7] text-[#475569]">
+                        {service.description}
+                      </p>
+                    </div>
+                  </article>
+                </Reveal>
+              ))}
+            </div>
+          )}
+
+          {area.specialHighlight && (
+            <Reveal delay={0.08} className="mt-10 sm:mt-12">
+              <div className="relative bg-[#0B1929] border border-[#C5A572]/45 border-l-4 border-l-[#C5A572] px-6 py-8 sm:px-10 sm:py-10 text-[#FFFFFF]">
+                <span
+                  className="pointer-events-none absolute top-0 right-0 h-5 w-5 border-t-2 border-r-2 border-[#C5A572]"
+                  aria-hidden="true"
+                />
+                <div className="flex flex-col gap-6 lg:flex-row lg:items-center lg:justify-between">
+                  <div className="flex items-start gap-4 sm:gap-5 max-w-2xl">
+                    <span className="inline-flex h-12 w-12 shrink-0 items-center justify-center border border-[#C5A572]/55 bg-[#142C44] text-[#C5A572]">
+                      <Clock className="w-6 h-6" strokeWidth={1.7} aria-hidden="true" />
+                    </span>
+                    <div>
+                      <h3 className="font-serif text-[26px] sm:text-[30px] leading-[1.15] font-semibold text-[#FFFFFF]">
+                        {area.specialHighlight.title}
+                      </h3>
+                      <p className="mt-2.5 text-[16px] sm:text-[17px] leading-[1.7] text-[#E2E8F0]">
+                        {area.specialHighlight.description}
+                      </p>
+                    </div>
+                  </div>
+
+                  <div className="shrink-0">
+                    <button
+                      type="button"
+                      onClick={() => openContactModal(area.title)}
+                      className="group inline-flex min-h-[50px] w-full sm:w-auto items-center justify-center gap-2.5 bg-[#C5A572] px-7 py-3.5 text-[15px] font-semibold text-[#0B1929] whitespace-nowrap transition-colors duration-200 hover:bg-[#E8D7B8] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#E8D7B8] focus-visible:ring-offset-2 focus-visible:ring-offset-[#0B1929]"
+                    >
+                      <span>{area.specialHighlight.ctaLabel}</span>
+                      <ArrowRight
+                        className="w-4 h-4 shrink-0 transition-transform duration-200 group-hover:translate-x-1"
+                        strokeWidth={2}
+                        aria-hidden="true"
+                      />
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </Reveal>
+          )}
 
           <p className="mt-7 text-[14.5px] leading-relaxed text-[#475569] max-w-3xl">
             Conteúdo de caráter meramente informativo. Cada demanda jurídica requer análise individualizada das circunstâncias, documentos e procedimentos aplicáveis ao caso concreto.

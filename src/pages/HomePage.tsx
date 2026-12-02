@@ -134,8 +134,8 @@ export function HomePage() {
                   <img
                     src={siteConfig.assets.heroPartners.src}
                     alt={siteConfig.assets.heroPartners.alt}
-                    width={1202}
-                    height={1600}
+                    width={siteConfig.assets.heroPartners.width}
+                    height={siteConfig.assets.heroPartners.height}
                     loading="eager"
                     fetchPriority="high"
                     decoding="async"
@@ -217,6 +217,12 @@ export function HomePage() {
                     <p className="mt-3.5 text-[16px] leading-[1.72] text-[#E2E8F0] max-w-[44ch]">
                       {area.shortDescription}
                     </p>
+
+                    {area.cardHighlight && (
+                      <p className="mt-3.5 text-[14.5px] font-medium leading-relaxed text-[#E8D7B8] border-l-2 border-[#C5A572] pl-3">
+                        {area.cardHighlight}
+                      </p>
+                    )}
                   </div>
 
                   <div className="mt-8 pt-6 border-t border-[#C5A572]/28">
